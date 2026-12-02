@@ -1,0 +1,17 @@
+[    0s] giants 87 sample 29928
+[   23s] fit set (30015, 4, 5120)
+[   37s] layer 10: variance kept by 50/100/200 = 0.281/0.382/0.500
+[   50s] layer 20: variance kept by 50/100/200 = 0.217/0.301/0.405
+[   63s] layer 30: variance kept by 50/100/200 = 0.238/0.328/0.439
+[   76s] layer 40: variance kept by 50/100/200 = 0.357/0.461/0.569
+[   77s] projected path 10/100
+[   80s] projected path 20/100
+[   84s] projected path 30/100
+[   86s] projected path 40/100
+[   90s] projected path 50/100
+[   94s] projected path 60/100
+[   98s] projected path 70/100
+[  101s] projected path 80/100
+[  103s] projected path 90/100
+[  105s] projected path 100/100
+[  105s] done

@@ -1,0 +1,154 @@
+{
+ "windows": {
+  "1": {
+   "baseline_random_median": 1.261,
+   "baseline_true_neighbour_median": 0.834,
+   "random_pairs_below_true_neighbour_median": 0.001,
+   "true_neighbour_pairs_above_random_median": 0.006,
+   "layouts": {
+    "pca": {
+     "crossings": 3143739,
+     "per_segment": 427.5,
+     "segments_without_crossing": 0.0,
+     "distance_pct_5_25_50_75_95": [
+      1.026,
+      1.153,
+      1.214,
+      1.267,
+      1.334
+     ],
+     "share_below_true_neighbour_median": 0.007,
+     "share_above_random_median": 0.277
+    },
+    "umap": {
+     "crossings": 9512012,
+     "per_segment": 1293.4,
+     "segments_without_crossing": 0.001,
+     "distance_pct_5_25_50_75_95": [
+      1.084,
+      1.182,
+      1.233,
+      1.279,
+      1.335
+     ],
+     "share_below_true_neighbour_median": 0.004,
+     "share_above_random_median": 0.343
+    },
+    "tsne": {
+     "crossings": 5640972,
+     "per_segment": 767.1,
+     "segments_without_crossing": 0.007,
+     "distance_pct_5_25_50_75_95": [
+      1.046,
+      1.16,
+      1.215,
+      1.265,
+      1.326
+     ],
+     "share_below_true_neighbour_median": 0.007,
+     "share_above_random_median": 0.268
+    }
+   }
+  },
+  "21": {
+   "baseline_random_median": 0.66,
+   "baseline_true_neighbour_median": 0.435,
+   "random_pairs_below_true_neighbour_median": 0.006,
+   "true_neighbour_pairs_above_random_median": 0.002,
+   "layouts": {
+    "pca": {
+     "crossings": 49061,
+     "per_segment": 6.7,
+     "segments_without_crossing": 0.087,
+     "distance_pct_5_25_50_75_95": [
+      0.416,
+      0.533,
+      0.6,
+      0.647,
+      0.696
+     ],
+     "share_below_true_neighbour_median": 0.066,
+     "share_above_random_median": 0.18
+    },
+    "umap": {
+     "crossings": 275562,
+     "per_segment": 37.5,
+     "segments_without_crossing": 0.04,
+     "distance_pct_5_25_50_75_95": [
+      0.467,
+      0.572,
+      0.626,
+      0.667,
+      0.713
+     ],
+     "share_below_true_neighbour_median": 0.032,
+     "share_above_random_median": 0.293
+    },
+    "tsne": {
+     "crossings": 108828,
+     "per_segment": 14.8,
+     "segments_without_crossing": 0.058,
+     "distance_pct_5_25_50_75_95": [
+      0.414,
+      0.535,
+      0.597,
+      0.645,
+      0.695
+     ],
+     "share_below_true_neighbour_median": 0.063,
+     "share_above_random_median": 0.173
+    }
+   }
+  },
+  "101": {
+   "baseline_random_median": 0.452,
+   "baseline_true_neighbour_median": 0.278,
+   "random_pairs_below_true_neighbour_median": 0.037,
+   "true_neighbour_pairs_above_random_median": 0.005,
+   "layouts": {
+    "pca": {
+     "crossings": 6441,
+     "per_segment": 0.9,
+     "segments_without_crossing": 0.53,
+     "distance_pct_5_25_50_75_95": [
+      0.032,
+      0.258,
+      0.344,
+      0.42,
+      0.478
+     ],
+     "share_below_true_neighbour_median": 0.321,
+     "share_above_random_median": 0.122
+    },
+    "umap": {
+     "crossings": 33854,
+     "per_segment": 4.6,
+     "segments_without_crossing": 0.226,
+     "distance_pct_5_25_50_75_95": [
+      0.04,
+      0.27,
+      0.341,
+      0.411,
+      0.473
+     ],
+     "share_below_true_neighbour_median": 0.275,
+     "share_above_random_median": 0.102
+    },
+    "tsne": {
+     "crossings": 12354,
+     "per_segment": 1.7,
+     "segments_without_crossing": 0.359,
+     "distance_pct_5_25_50_75_95": [
+      0.028,
+      0.236,
+      0.309,
+      0.411,
+      0.47
+     ],
+     "share_below_true_neighbour_median": 0.39,
+     "share_above_random_median": 0.099
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "subset: 100 paths, 438,161 states": {
+  "pass": true,
+  "detail": "100 paths, 438161 states"
+ },
+ "exact kNN L10: shape, range, no self, sorted, finite": {
+  "pass": true,
+  "detail": "(438161, 10)"
+ },
+ "exact kNN L20: shape, range, no self, sorted, finite": {
+  "pass": true,
+  "detail": "(438161, 10)"
+ },
+ "exact kNN L30: shape, range, no self, sorted, finite": {
+  "pass": true,
+  "detail": "(438161, 10)"
+ },
+ "exact kNN L40: shape, range, no self, sorted, finite": {
+  "pass": true,
+  "detail": "(438161, 10)"
+ },
+ "PCA-200 L10: shape, finite, orthonormal, variance decreasing": {
+  "pass": true,
+  "detail": "(438161, 200)"
+ },
+ "PCA-200 L20: shape, finite, orthonormal, variance decreasing": {
+  "pass": true,
+  "detail": "(438161, 200)"
+ },
+ "PCA-200 L30: shape, finite, orthonormal, variance decreasing": {
+  "pass": true,
+  "detail": "(438161, 200)"
+ },
+ "PCA-200 L40: shape, finite, orthonormal, variance decreasing": {
+  "pass": true,
+  "detail": "(438161, 200)"
+ },
+ "layout+quality files L10 pca": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L10 umap": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L10 tsne": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L20 pca": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L20 umap": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L20 tsne": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L30 pca": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L30 umap": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L30 tsne": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L40 pca": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L40 umap": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "layout+quality files L40 tsne": {
+  "pass": true,
+  "detail": "(438161, 2)"
+ },
+ "app: path_of.u8 equals path index per state": {
+  "pass": true,
+  "detail": ""
+ },
+ "app: meta paths offsets/lengths": {
+  "pass": true,
+  "detail": ""
+ },
+ "app export L10: 3 layouts, 3 trust arrays, lognorm equal their sources": {
+  "pass": true,
+  "detail": ""
+ },
+ "app export L20: 3 layouts, 3 trust arrays, lognorm equal their sources": {
+  "pass": true,
+  "detail": ""
+ },
+ "app export L30: 3 layouts, 3 trust arrays, lognorm equal their sources": {
+  "pass": true,
+  "detail": ""
+ },
+ "app export L40: 3 layouts, 3 trust arrays, lognorm equal their sources": {
+  "pass": true,
+  "detail": ""
+ },
+ "app tokens: token ids equal the metadata files for all 100 paths": {
+  "pass": true,
+  "detail": ""
+ },
+ "app tokens: region equals token_regions for all 100 paths": {
+  "pass": true,
+  "detail": ""
+ },
+ "app tokens: every used id has a text": {
+  "pass": true,
+  "detail": "5306 texts"
+ },
+ "app tokens: kind recomputed from the texts equals kind.u8": {
+  "pass": true,
+  "detail": ""
+ },
+ "per-token texts joined equal the stored decoded_response": {
+  "pass": true,
+  "detail": "43/100 paths exactly equal; others differ only where multi-byte characters are split over tokens: paths [0, 1, 2, 5, 8, 11, 12, 13, 14, 15]"
+ },
+ "overview.json: 4 layers x 100 paths with partners": {
+  "pass": true,
+  "detail": ""
+ },
+ "brute force vs saved quality files L20 tsne (300 states): rank and qs2": {
+  "pass": true,
+  "detail": "rank mismatches 0, qs2 mismatches 0"
+ },
+ "brute force vs saved quality files L10 umap (300 states): rank and qs2": {
+  "pass": true,
+  "detail": "rank mismatches 0, qs2 mismatches 0"
+ },
+ "brute force vs saved quality files L40 pca (300 states): rank and qs2": {
+  "pass": true,
+  "detail": "rank mismatches 0, qs2 mismatches 0"
+ },
+ "documented median ranks (t-SNE L20=10, UMAP L20=52, PCA L20=8571) match the summary file": {
+  "pass": true,
+  "detail": "10.0, 52.0, 8571.0"
+ },
+ "documented mean qs2 (t-SNE L10 .583, UMAP L20 .861, PCA L20 .997)": {
+  "pass": true,
+  "detail": ""
+ },
+ "same-token neighbour share recomputed (L10 .941, L20 .692; documented 94% / 69%)": {
+  "pass": true,
+  "detail": "0.941, 0.692"
+ },
+ "same-path neighbour share L20 recomputed (documented .701)": {
+  "pass": true,
+  "detail": "0.7012"
+ },
+ "loops: path 43 period 13 and share .959 in the saved summary": {
+  "pass": true,
+  "detail": ""
+ },
+ "loop period recomputed directly: ids repeat with period 13 for 100% of tokens 5000-16000": {
+  "pass": true,
+  "detail": ""
+ },
+ "giants recomputed from the norms: 87 states": {
+  "pass": true,
+  "detail": "87"
+ },
+ "doc exists: README.md": {
+  "pass": true,
+  "detail": "43062"
+ },
+ "doc exists: RESULTS.md": {
+  "pass": true,
+  "detail": "21739"
+ },
+ "doc exists: WALKTHROUGH.md": {
+  "pass": true,
+  "detail": "19317"
+ },
+ "doc exists: FINDINGS.md": {
+  "pass": true,
+  "detail": "21463"
+ },
+ "doc exists: CLAUDE.md": {
+  "pass": true,
+  "detail": "62986"
+ }
+}

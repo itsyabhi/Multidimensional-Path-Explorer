@@ -1,0 +1,50 @@
+{
+ "10": {
+  "spearman_own_repetition_vs_mean_repetition_of_5_closest_partner_paths": 0.746,
+  "shuffled_paths_null_mean_and_95th_percentile": [
+   -0.007,
+   0.226
+  ],
+  "same_outcome_among_5_closest_partners": 0.66,
+  "chance_same_outcome": 0.578,
+  "same_category_among_5_closest_partners": 0.874,
+  "chance_same_category": 0.5,
+  "spearman_own_length_vs_mean_length_of_partners": 0.83
+ },
+ "20": {
+  "spearman_own_repetition_vs_mean_repetition_of_5_closest_partner_paths": 0.775,
+  "shuffled_paths_null_mean_and_95th_percentile": [
+   -0.011,
+   0.257
+  ],
+  "same_outcome_among_5_closest_partners": 0.64,
+  "chance_same_outcome": 0.578,
+  "same_category_among_5_closest_partners": 0.8,
+  "chance_same_category": 0.5,
+  "spearman_own_length_vs_mean_length_of_partners": 0.861
+ },
+ "30": {
+  "spearman_own_repetition_vs_mean_repetition_of_5_closest_partner_paths": 0.744,
+  "shuffled_paths_null_mean_and_95th_percentile": [
+   -0.01,
+   0.255
+  ],
+  "same_outcome_among_5_closest_partners": 0.652,
+  "chance_same_outcome": 0.578,
+  "same_category_among_5_closest_partners": 0.824,
+  "chance_same_category": 0.5,
+  "spearman_own_length_vs_mean_length_of_partners": 0.835
+ },
+ "40": {
+  "spearman_own_repetition_vs_mean_repetition_of_5_closest_partner_paths": 0.759,
+  "shuffled_paths_null_mean_and_95th_percentile": [
+   -0.007,
+   0.276
+  ],
+  "same_outcome_among_5_closest_partners": 0.656,
+  "chance_same_outcome": 0.578,
+  "same_category_among_5_closest_partners": 0.846,
+  "chance_same_category": 0.5,
+  "spearman_own_length_vs_mean_length_of_partners": 0.859
+ }
+}

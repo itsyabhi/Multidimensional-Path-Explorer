@@ -1,0 +1,12 @@
+# raw data (132 GiB) and local environments are never committed
+/Data/
+.venv/
+.venv-dr/
+__pycache__/
+.DS_Store
+# large arrays: regenerate with the scripts in src/ (see README)
+outputs/work/
+outputs/*.npy
+outputs/*.npz
+!outputs/zu_stats_100.npz
+outputs/*.f32

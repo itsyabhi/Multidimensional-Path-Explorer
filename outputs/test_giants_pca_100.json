@@ -1,0 +1,178 @@
+{
+ "sample": 29928,
+ "giant_weight_in_with_fit": 0.002898550724637681,
+ "layers": {
+  "10": {
+   "top2_subspace_overlap (1=identical)": 0.9996,
+   "top5_subspace_overlap (1=identical)": 0.9999,
+   "top50_subspace_overlap (1=identical)": 0.9994,
+   "cos_matching_components_1to5": [
+    0.9999,
+    0.9996,
+    0.9995,
+    0.9998,
+    1.0
+   ],
+   "variance_share_pc1_pc2 without": [
+    0.0213,
+    0.016
+   ],
+   "variance_share_pc1_pc2 with": [
+    0.0213,
+    0.016
+   ],
+   "giants_top2_coords_in_normal_std_units: median |PC1|,|PC2|": [
+    0.926,
+    0.816
+   ],
+   "giants_top2: max |PC1|,|PC2|": [
+    1.977,
+    2.678
+   ],
+   "normal_states_top2: p99 |PC1|,|PC2|": [
+    2.376,
+    2.965
+   ],
+   "dist_in_top50_space giants min/median/max": [
+    0.2708,
+    0.6518,
+    0.82
+   ],
+   "dist_in_top50_space normal p50/p99/max": [
+    0.5016,
+    0.8442,
+    0.9159
+   ],
+   "giants_spread_in_top50_space (median dist to their own centroid)": 0.5215
+  },
+  "20": {
+   "top2_subspace_overlap (1=identical)": 0.9994,
+   "top5_subspace_overlap (1=identical)": 0.9997,
+   "top50_subspace_overlap (1=identical)": 0.98,
+   "cos_matching_components_1to5": [
+    1.0,
+    0.9994,
+    0.9997,
+    0.9997,
+    1.0
+   ],
+   "variance_share_pc1_pc2 without": [
+    0.0157,
+    0.0118
+   ],
+   "variance_share_pc1_pc2 with": [
+    0.0157,
+    0.0118
+   ],
+   "giants_top2_coords_in_normal_std_units: median |PC1|,|PC2|": [
+    0.165,
+    0.827
+   ],
+   "giants_top2: max |PC1|,|PC2|": [
+    0.211,
+    0.838
+   ],
+   "normal_states_top2: p99 |PC1|,|PC2|": [
+    2.488,
+    3.249
+   ],
+   "dist_in_top50_space giants min/median/max": [
+    0.2048,
+    0.2112,
+    0.213
+   ],
+   "dist_in_top50_space normal p50/p99/max": [
+    0.4417,
+    0.7299,
+    0.7967
+   ],
+   "giants_spread_in_top50_space (median dist to their own centroid)": 0.0039
+  },
+  "30": {
+   "top2_subspace_overlap (1=identical)": 0.9965,
+   "top5_subspace_overlap (1=identical)": 0.9991,
+   "top50_subspace_overlap (1=identical)": 0.9859,
+   "cos_matching_components_1to5": [
+    1.0,
+    0.9965,
+    0.9978,
+    0.9989,
+    1.0
+   ],
+   "variance_share_pc1_pc2 without": [
+    0.0202,
+    0.0125
+   ],
+   "variance_share_pc1_pc2 with": [
+    0.0202,
+    0.0125
+   ],
+   "giants_top2_coords_in_normal_std_units: median |PC1|,|PC2|": [
+    0.199,
+    1.557
+   ],
+   "giants_top2: max |PC1|,|PC2|": [
+    0.231,
+    1.618
+   ],
+   "normal_states_top2: p99 |PC1|,|PC2|": [
+    2.567,
+    2.86
+   ],
+   "dist_in_top50_space giants min/median/max": [
+    0.3322,
+    0.3361,
+    0.3572
+   ],
+   "dist_in_top50_space normal p50/p99/max": [
+    0.4664,
+    0.7624,
+    0.8526
+   ],
+   "giants_spread_in_top50_space (median dist to their own centroid)": 0.0078
+  },
+  "40": {
+   "top2_subspace_overlap (1=identical)": 0.9998,
+   "top5_subspace_overlap (1=identical)": 0.9998,
+   "top50_subspace_overlap (1=identical)": 0.9994,
+   "cos_matching_components_1to5": [
+    0.9998,
+    0.9999,
+    0.9999,
+    0.9999,
+    0.9998
+   ],
+   "variance_share_pc1_pc2 without": [
+    0.0307,
+    0.0223
+   ],
+   "variance_share_pc1_pc2 with": [
+    0.0308,
+    0.0223
+   ],
+   "giants_top2_coords_in_normal_std_units: median |PC1|,|PC2|": [
+    1.319,
+    0.431
+   ],
+   "giants_top2: max |PC1|,|PC2|": [
+    2.397,
+    1.282
+   ],
+   "normal_states_top2: p99 |PC1|,|PC2|": [
+    2.404,
+    2.865
+   ],
+   "dist_in_top50_space giants min/median/max": [
+    0.2,
+    0.5685,
+    0.7838
+   ],
+   "dist_in_top50_space normal p50/p99/max": [
+    0.5877,
+    0.8541,
+    0.9167
+   ],
+   "giants_spread_in_top50_space (median dist to their own centroid)": 0.4687
+  }
+ }
+}

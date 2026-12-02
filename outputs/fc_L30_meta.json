@@ -1,0 +1,15 @@
+{
+ "layer": 30,
+ "n_states": 438161,
+ "minutes": 26.018353184064228,
+ "tolerance": 1e-05,
+ "checks": {
+  "pilot_all_states": null,
+  "float64_brute_force_8_states_x_15_slots": {
+   "slots_that_differ": 15,
+   "of": 120,
+   "max_difference_in_rank": 4
+  },
+  "all_counts_at_least_1": true
+ }
+}

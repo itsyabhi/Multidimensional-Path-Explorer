@@ -1,0 +1,125 @@
+{
+ "fit_set_states": 30015,
+ "layers": {
+  "10": {
+   "variance_kept_by_k_components": {
+    "50": 0.2813,
+    "100": 0.3815,
+    "200": 0.5001
+   },
+   "neighbours_found_vs_full": {
+    "50": 0.6047,
+    "100": 0.6862,
+    "200": 0.7659
+   },
+   "temporal": {
+    "full": {
+     "same_path": 0.5871,
+     "within_5_tokens": 0.0063
+    },
+    "50": {
+     "same_path": 0.5163,
+     "within_5_tokens": 0.0053
+    },
+    "100": {
+     "same_path": 0.5443,
+     "within_5_tokens": 0.0057
+    },
+    "200": {
+     "same_path": 0.5595,
+     "within_5_tokens": 0.0057
+    }
+   }
+  },
+  "20": {
+   "variance_kept_by_k_components": {
+    "50": 0.2174,
+    "100": 0.3012,
+    "200": 0.4051
+   },
+   "neighbours_found_vs_full": {
+    "50": 0.4907,
+    "100": 0.6056,
+    "200": 0.7036
+   },
+   "temporal": {
+    "full": {
+     "same_path": 0.6949,
+     "within_5_tokens": 0.0833
+    },
+    "50": {
+     "same_path": 0.4647,
+     "within_5_tokens": 0.0234
+    },
+    "100": {
+     "same_path": 0.5405,
+     "within_5_tokens": 0.0336
+    },
+    "200": {
+     "same_path": 0.5988,
+     "within_5_tokens": 0.0443
+    }
+   }
+  },
+  "30": {
+   "variance_kept_by_k_components": {
+    "50": 0.238,
+    "100": 0.3285,
+    "200": 0.4395
+   },
+   "neighbours_found_vs_full": {
+    "50": 0.4953,
+    "100": 0.5987,
+    "200": 0.6906
+   },
+   "temporal": {
+    "full": {
+     "same_path": 0.7138,
+     "within_5_tokens": 0.0663
+    },
+    "50": {
+     "same_path": 0.5355,
+     "within_5_tokens": 0.0252
+    },
+    "100": {
+     "same_path": 0.6031,
+     "within_5_tokens": 0.031
+    },
+    "200": {
+     "same_path": 0.6455,
+     "within_5_tokens": 0.0383
+    }
+   }
+  },
+  "40": {
+   "variance_kept_by_k_components": {
+    "50": 0.3571,
+    "100": 0.4605,
+    "200": 0.5695
+   },
+   "neighbours_found_vs_full": {
+    "50": 0.4945,
+    "100": 0.6112,
+    "200": 0.7048
+   },
+   "temporal": {
+    "full": {
+     "same_path": 0.6928,
+     "within_5_tokens": 0.0269
+    },
+    "50": {
+     "same_path": 0.5405,
+     "within_5_tokens": 0.0114
+    },
+    "100": {
+     "same_path": 0.6076,
+     "within_5_tokens": 0.0142
+    },
+    "200": {
+     "same_path": 0.6432,
+     "within_5_tokens": 0.0167
+    }
+   }
+  }
+ }
+}

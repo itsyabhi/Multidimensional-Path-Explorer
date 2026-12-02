@@ -1,0 +1,5 @@
+[    0s] paths [64, 80, 12, 82] ['math-correct', 'physics-correct', 'math-incorrect', 'physics-incorrect'] [1852, 1865, 5160, 5835]
+[   33s] pool
+[   48s] block 0
+[   61s] block 8000
+[   61s] done 14708

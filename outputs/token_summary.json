@@ -1,0 +1,198 @@
+{
+ "n_states": 438161,
+ "unique_tokens": 5306,
+ "region_share": {
+  "control": 0.0007,
+  "thinking": 0.9415,
+  "final_answer": 0.0578
+ },
+ "kind_share": {
+  "word": 0.5099,
+  "digit": 0.1878,
+  "punctuation/symbol": 0.2274,
+  "whitespace": 0.0638,
+  "special": 0.0007,
+  "partial bytes": 0.0103
+ },
+ "top_tokens": [
+  [
+   "' '",
+   25359,
+   0.0579
+  ],
+  [
+   "'.'",
+   19041,
+   0.0435
+  ],
+  [
+   "','",
+   18764,
+   0.0428
+  ],
+  [
+   "'1'",
+   16523,
+   0.0377
+  ],
+  [
+   "' the'",
+   16071,
+   0.0367
+  ],
+  [
+   "'0'",
+   14053,
+   0.0321
+  ],
+  [
+   "'2'",
+   12003,
+   0.0274
+  ],
+  [
+   "' is'",
+   10790,
+   0.0246
+  ],
+  [
+   "'5'",
+   7572,
+   0.0173
+  ],
+  [
+   "' ='",
+   6543,
+   0.0149
+  ],
+  [
+   "'3'",
+   6382,
+   0.0146
+  ],
+  [
+   "'4'",
+   6336,
+   0.0145
+  ],
+  [
+   "'9'",
+   5641,
+   0.0129
+  ],
+  [
+   "'6'",
+   4265,
+   0.0097
+  ],
+  [
+   "'.\\n\\n'",
+   3970,
+   0.0091
+  ]
+ ],
+ "giants": {
+  "n": 87,
+  "tokens": [
+   [
+    "'.'",
+    29,
+    "share of all uses of this token that are giants: 0.0015"
+   ],
+   [
+    "' '",
+    24,
+    "share of all uses of this token that are giants: 0.0009"
+   ],
+   [
+    "'1'",
+    11,
+    "share of all uses of this token that are giants: 0.0007"
+   ],
+   [
+    "'0'",
+    10,
+    "share of all uses of this token that are giants: 0.0007"
+   ],
+   [
+    "'3'",
+    2,
+    "share of all uses of this token that are giants: 0.0003"
+   ],
+   [
+    "'-'",
+    2,
+    "share of all uses of this token that are giants: 0.0014"
+   ],
+   [
+    "'2'",
+    2,
+    "share of all uses of this token that are giants: 0.0002"
+   ],
+   [
+    "'in'",
+    2,
+    "share of all uses of this token that are giants: 0.0179"
+   ],
+   [
+    "'9'",
+    1,
+    "share of all uses of this token that are giants: 0.0002"
+   ],
+   [
+    "'/'",
+    1,
+    "share of all uses of this token that are giants: 0.0004"
+   ],
+   [
+    "'^{-'",
+    1,
+    "share of all uses of this token that are giants: 0.0065"
+   ],
+   [
+    "' rejection'",
+    1,
+    "share of all uses of this token that are giants: 0.0263"
+   ]
+  ],
+  "kind_share": {
+   "word": 0.046,
+   "digit": 0.299,
+   "punctuation/symbol": 0.379,
+   "whitespace": 0.276,
+   "special": 0.0,
+   "partial bytes": 0.0
+  },
+  "region_share": {
+   "control": 0.0,
+   "thinking": 0.954,
+   "final_answer": 0.046
+  }
+ },
+ "mean_log10_rank_L20_tsne_by_region": {
+  "control": 1.076,
+  "thinking": 1.521,
+  "final_answer": 1.707
+ },
+ "mean_log10_rank_L20_tsne_by_kind": {
+  "word": 1.48,
+  "digit": 1.455,
+  "punctuation/symbol": 1.639,
+  "whitespace": 1.767,
+  "special": 1.076,
+  "partial bytes": 1.657
+ },
+ "mean_log10_rank_L20_umap_by_region": {
+  "control": 1.043,
+  "thinking": 2.011,
+  "final_answer": 2.196
+ },
+ "mean_log10_rank_L20_umap_by_kind": {
+  "word": 1.993,
+  "digit": 1.933,
+  "punctuation/symbol": 2.078,
+  "whitespace": 2.287,
+  "special": 1.043,
+  "partial bytes": 2.155
+ }
+}

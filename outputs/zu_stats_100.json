@@ -1,0 +1,65 @@
+{
+ "n_states_used": 438074,
+ "layers": {
+  "10": {
+   "std_min/median/max": [
+    0.003023034472551742,
+    0.004959483259969531,
+    0.0722239086254875
+   ],
+   "if_giants_included: std relative change median/max": [
+    4.980206751081795e-05,
+    0.0005002133295211042
+   ],
+   "if_giants_included: mean shift in std units median/max": [
+    3.303317092292799e-05,
+    0.00044428441780710573
+   ]
+  },
+  "20": {
+   "std_min/median/max": [
+    0.00401156962543076,
+    0.005560901759976118,
+    0.060673314689233676
+   ],
+   "if_giants_included: std relative change median/max": [
+    9.761030643723467e-05,
+    0.13395106426548176
+   ],
+   "if_giants_included: mean shift in std units median/max": [
+    2.535698993827415e-05,
+    0.0075355430434846955
+   ]
+  },
+  "30": {
+   "std_min/median/max": [
+    0.006330843099323805,
+    0.007446639516411327,
+    0.08369539049618285
+   ],
+   "if_giants_included: std relative change median/max": [
+    9.746047019099091e-05,
+    0.02881567288917375
+   ],
+   "if_giants_included: mean shift in std units median/max": [
+    2.647010638138303e-05,
+    0.0034075802939148325
+   ]
+  },
+  "40": {
+   "std_min/median/max": [
+    0.006718160149902068,
+    0.007984823382140691,
+    0.1547925014053375
+   ],
+   "if_giants_included: std relative change median/max": [
+    5.574991028223231e-05,
+    0.0010879729429320584
+   ],
+   "if_giants_included: mean shift in std units median/max": [
+    0.00011589168121331147,
+    0.0006090524061480846
+   ]
+  }
+ }
+}

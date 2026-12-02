@@ -1,0 +1,63 @@
+\documentclass[9pt,a4paper]{article}
+\usepackage[margin=11mm,top=8mm,bottom=7mm]{geometry}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{microtype,enumitem,xcolor,booktabs,array}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{1b3a6b}
+\titleformat{\section}{\bfseries\color{navy}}{}{0pt}{}\titlespacing*{\section}{0pt}{3.5pt}{1pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{1.5pt}\pagestyle{empty}\linespread{0.96}
+\setlist{nosep,leftmargin=10pt}
+\begin{document}\fontsize{8.5}{9.8}\selectfont
+\begin{center}{\large\bfseries\color{navy} Path Explorer: Interactive Visual Exploration of LLM Token Trajectories in 2D Projections}\\[1pt]
+{\small Abhinav Yadav, Garima Papnai $|$ Graphics course project, IISc}\end{center}
+
+\section{Problem statement}
+When a language model writes an answer it passes through thousands of hidden states, one per token, so each answer is a long path in a 5,120-dimensional space. We want to look at many such paths together and find patterns: groups, outliers and repeated structure. Squeezing the states to 2D with PCA, UMAP or t-SNE distorts distances and neighbourhoods, and drawing every line gives an unreadable hairball. Our project builds a linked, interactive viewer for a large set of such paths that also shows where each 2D picture can and cannot be trusted. Data: Qwen3-14B answers to 1,000 MMLU-Pro math and physics questions (3.4M states, 4 layers); we work with 100 paths (438,161 states) per layer.
+
+\section{Related work}
+{\footnotesize\begin{enumerate}[label={[\arabic*]},leftmargin=18pt]
+\item T. Munz-K\"orner and D. Weiskopf. Exploring visual quality of multidimensional time series projections. \emph{Visual Informatics} 8(2):27--42, 2024. doi:10.1016/j.visinf.2024.04.004
+\item L. McInnes, J. Healy, J. Melville. UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction. arXiv:1802.03426, 2018.
+\item L. van der Maaten, G. Hinton. Visualizing data using t-SNE. \emph{J. Machine Learning Research} 9:2579--2605, 2008.
+\item P. G. Poli\v{c}ar, M. Stra\v{z}ar, B. Zupan. openTSNE: A modular Python library for t-SNE dimensionality reduction and embedding. \emph{J. Statistical Software} 109(3):1--30, 2024. doi:10.18637/jss.v109.i03
+\item A. Yang et al. Qwen3 Technical Report. arXiv:2505.09388, 2025.
+\item Y. Wang et al. MMLU-Pro: A more robust and challenging multi-task language understanding benchmark. NeurIPS Datasets and Benchmarks Track, 2024 (arXiv:2406.01574).
+\end{enumerate}}
+
+\section{Work completed}
+\begin{itemize}
+\item \textbf{Data and preparation.} Checked the index and metadata of all 1,000 paths and the vectors of 40 random paths; built a stratified 100-path subset (rare incorrect and truncated answers over-sampled); found 87 extreme-length states (0.02\%, layers 20 and 30 only). Vectors are made unit length, standardised per dimension and made unit length again (several variants compared by neighbour agreement); the original length is kept as an attribute.
+\item \textbf{Neighbours and layouts.} Exact 10 nearest neighbours in the full 5,120-D space for all 438k states in 4 layers (GPU, checked against float64); PCA, UMAP and t-SNE layouts of all states for layers 10/20/30/40 (UMAP 11--51 min, t-SNE 3--6 min per layer).
+\item \textbf{Our own quality measures.} The paper's qs1 failed at our scale (negative for 96--99.9\% of states), so we devised a scale-free \emph{true-neighbour rank}: where a state's 5 exact high-D neighbours land in the 2D distance order. It is not from the paper. The paper's qs2 (5-neighbour overlap) is computed offline as a companion; both were re-checked with noise, shuffled-layout and seed-repeat tests. Because the rank only looks one way, we added \emph{false closeness}: the real-space rank of a dot's 5 nearest 2D dots (computed exactly for all four layers).
+\item \textbf{Pilots.} The paper's qs1, step metrics qc1/qc2 and line crossings gave no useful signal at our scale and were dropped (kept as documented negative results).
+\item \textbf{Browser app} (raw WebGL, no libraries): three linked views of 438k points; brush and click selection; per-path lines with display-only smoothing; colouring by path type, position, vector length, true-neighbour rank, false closeness, token region/kind and repeated stretch; filters; per-path timeline strips; overview of the 100 paths with outlier flag; decoded token text with a pinned reading panel; speed profiled and fixed.
+\item \textbf{Validation.} 48 data checks and 73 app checks pass; bugs found and fixed (split multi-byte characters, GPU buffer leak).
+\end{itemize}
+
+\section{Results and evaluation}
+\textbf{1. Which projection keeps neighbourhoods best?} Table~1 checks both directions: are a state's true neighbours kept close, and are the dots that look close really close?
+\begin{center}\small
+\begin{tabular}{@{}l rrrr c rrrr@{}}\toprule
+ & \multicolumn{4}{c}{True neighbours kept close} & & \multicolumn{4}{c}{Strangers placed close}\\
+ & L10 & L20 & L30 & L40 & qs2 & L10 & L20 & L30 & L40\\\midrule
+PCA   & 1,972 & 8,571 & 7,018 & 4,981 & 0.99--1.00 & 47,672 & 73,116 & 63,509 & 48,802\\
+UMAP  & 15 & 52 & 45 & 35 & 0.75--0.86 & 21 & 375 & 203 & 103\\
+t-SNE & 7 & 10 & 9 & 10 & 0.58--0.65 & 8 & 11 & 10 & 12\\\bottomrule
+\end{tabular}\\[1pt]{\footnotesize Table 1. Median rank among 438k states (lower is better, 1 is perfect). Left: rank of a state's 5 true neighbours in the picture. Right: real rank of a dot's 5 nearest dots in the picture. qs2: mean, 0 good, 1 bad.}\end{center}
+t-SNE is best in both directions at every layer and PCA keeps almost no neighbourhoods. UMAP keeps true neighbours fairly well but places strangers close, most at layer 20 (rank 375 vs 11 for t-SNE); 7--15\% of its ``good'' dots still have strangers close (t-SNE 2--3\%). The ranking is stable across seeds (method gap 0.31 vs seed noise $\le$0.005 in $\log_{10}$ rank).\\
+\textbf{2. Where is the loss?} Part of it happens before 2D: the first 100 PCA columns keep only 60--69\% of true neighbours, so even a perfect 2D layout of them would score qs2 0.38 (layer 20; t-SNE reaches 0.64).\\
+\textbf{3. Patterns found.}
+\begin{itemize}
+\item \emph{Token identity dominates:} 69--94\% of nearest neighbours are the same token; token kind explains 22--42\% of PC1. Then come problem category and repetition; outcome and position in the path are near chance.
+\item \emph{Path 43 is the one clear outlier:} an exact 13-token loop repeated 1,021 times, seen as thin, slowly drifting curves.
+\item \emph{Repetition vs. outcome:} incorrect/truncated answers repeat more text (43--74\% vs $\sim$30\%), but this is mostly a length effect (correlation 0.89 with log length).
+\item \emph{No clean clusters:} the 100 paths form a continuum; paths on similar questions are somewhat closer ($\rho$=0.23).
+\end{itemize}
+\textbf{4. Interaction and limits.} Mouse-move redraw 0.3 ms; 60 selected smoothed paths 8 ms per view (raw lines 25 ms). No user study yet.
+
+\section{Discussion}
+\textbf{Most difficult:} making quality measures meaningful at this scale. The paper's measures assume about 1,000 points; with 438k states in 5,120-D, global distance scaling made qs1 negative for 96--99.9\% of states, step metrics showed every step as a jump, and crossings carried no information against a fair near-miss baseline. Each was tested, rejected and replaced by a scale-free rank measure, and the exact neighbours need a 438k $\times$ 438k comparison per layer (about 25--30 min of GPU time each). \textbf{Most exciting:} linked brushing with the timeline and reading panel: pointing at a strange region shows the exact tokens behind it. It exposed the 13-token loop and showed that much apparent structure is token identity, an honest finding we could not have reached from the 2D pictures alone.
+
+\section{Responsibilities of team members}
+Areas to divide between the two members: (1) data audit, subset and preparation; (2) exact neighbours and PCA/UMAP/t-SNE layouts; (3) quality measures, pilots and rejected metrics; (4) interactive app (rendering, selection, timeline, overview); (5) pattern analysis and findings; (6) validation and performance measurements; (7) documentation, report and presentation.
+\end{document}

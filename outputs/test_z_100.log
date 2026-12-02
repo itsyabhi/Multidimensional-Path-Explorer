@@ -1,0 +1,22 @@
+[    22s] pass1 done; giants: 87
+[    61s] pass2 done; sample (29928, 4, 5120)
+[    61s] stats done
+[   125s] P/G/W layer 10 done
+[   189s] P/G/W layer 20 done
+[   255s] P/G/W layer 30 done
+[   318s] P/G/W layer 40 done
+[   347s] pass3 path 10/100
+[   369s] pass3 path 20/100
+[   388s] pass3 path 30/100
+[   400s] pass3 path 40/100
+[   428s] pass3 path 50/100
+[   451s] pass3 path 60/100
+[   476s] pass3 path 70/100
+[   488s] pass3 path 80/100
+[   501s] pass3 path 90/100
+[   515s] pass3 path 100/100
+[   515s] layer 10 overlap {'a-c': 0.9262, 'a-z': 0.8568, 'a-zu': 0.8557, 'a-zr': 0.8668, 'c-z': 0.8833, 'c-zu': 0.8823, 'c-zr': 0.8383, 'z-zu': 0.9964, 'z-zr': 0.8678, 'zu-zr': 0.867}
+[   515s] layer 20 overlap {'a-c': 0.8974, 'a-z': 0.7166, 'a-zu': 0.7174, 'a-zr': 0.6991, 'c-z': 0.7393, 'c-zu': 0.74, 'c-zr': 0.6759, 'z-zu': 0.996, 'z-zr': 0.7653, 'zu-zr': 0.7646}
+[   515s] layer 30 overlap {'a-c': 0.8886, 'a-z': 0.8182, 'a-zu': 0.8177, 'a-zr': 0.8173, 'c-z': 0.8581, 'c-zu': 0.8575, 'c-zr': 0.776, 'z-zu': 0.997, 'z-zr': 0.8058, 'zu-zr': 0.8055}
+[   515s] layer 40 overlap {'a-c': 0.8303, 'a-z': 0.7877, 'a-zu': 0.7906, 'a-zr': 0.7474, 'c-z': 0.8598, 'c-zu': 0.8613, 'c-zr': 0.7867, 'z-zu': 0.9842, 'z-zr': 0.8416, 'zu-zr': 0.8378}
+[   515s] wrote outputs/test_z_100.json

@@ -1,0 +1,27 @@
+{
+ "pca": {
+  "median_real_rank_of_the_5_nearest_dots": 72750.4,
+  "share_within_real_rank_10": 0.003,
+  "share_within_real_rank_100": 0.013,
+  "mean_log10_rank": 4.673,
+  "spearman_with_the_old_direction_per_state": 0.497,
+  "old_direction_median_rank_of_true_neighbours": 8045.7
+ },
+ "umap": {
+  "median_real_rank_of_the_5_nearest_dots": 386.0,
+  "share_within_real_rank_10": 0.2,
+  "share_within_real_rank_100": 0.401,
+  "mean_log10_rank": 2.661,
+  "spearman_with_the_old_direction_per_state": 0.728,
+  "old_direction_median_rank_of_true_neighbours": 65.3
+ },
+ "tsne": {
+  "median_real_rank_of_the_5_nearest_dots": 11.0,
+  "share_within_real_rank_10": 0.488,
+  "share_within_real_rank_100": 0.81,
+  "mean_log10_rank": 1.252,
+  "spearman_with_the_old_direction_per_state": 0.742,
+  "old_direction_median_rank_of_true_neighbours": 15.3
+ },
+ "chance_median_real_rank": 219080
+}

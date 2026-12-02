@@ -1,0 +1,20 @@
+{
+ "layer": 20,
+ "n_states": 438161,
+ "minutes": 34.851375595728555,
+ "tolerance": 1e-05,
+ "checks": {
+  "pilot_all_states": {
+   "states": 3000,
+   "share_slots_equal": 0.033,
+   "max_abs_diff_in_log10": 0.301,
+   "mean_abs_diff_in_log10": 0.01861
+  },
+  "float64_brute_force_8_states_x_15_slots": {
+   "slots_that_differ": 19,
+   "of": 120,
+   "max_difference_in_rank": 2
+  },
+  "all_counts_at_least_1": true
+ }
+}

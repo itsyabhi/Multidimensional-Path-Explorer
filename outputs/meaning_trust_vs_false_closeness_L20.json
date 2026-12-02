@@ -1,0 +1,29 @@
+{
+ "pca": {
+  "share_of_dots_green_in_the_app": 0.002,
+  "share_of_dots_red_in_the_app": 0.607,
+  "among_green_dots_share_surrounded_by_strangers(median real rank of 5 nearest dots >= 100)": 0.429,
+  "among_green_dots_share_with_median_real_rank_of_nearest_dots_>=1000": 0.143,
+  "among_NOT_green_dots_share_surrounded_by_strangers": 0.996,
+  "spearman_between_the_two_numbers": 0.497,
+  "n_green": 7
+ },
+ "umap": {
+  "share_of_dots_green_in_the_app": 0.277,
+  "share_of_dots_red_in_the_app": 0.073,
+  "among_green_dots_share_surrounded_by_strangers(median real rank of 5 nearest dots >= 100)": 0.159,
+  "among_green_dots_share_with_median_real_rank_of_nearest_dots_>=1000": 0.089,
+  "among_NOT_green_dots_share_surrounded_by_strangers": 0.801,
+  "spearman_between_the_two_numbers": 0.728,
+  "n_green": 832
+ },
+ "tsne": {
+  "share_of_dots_green_in_the_app": 0.528,
+  "share_of_dots_red_in_the_app": 0.046,
+  "among_green_dots_share_surrounded_by_strangers(median real rank of 5 nearest dots >= 100)": 0.022,
+  "among_green_dots_share_with_median_real_rank_of_nearest_dots_>=1000": 0.001,
+  "among_NOT_green_dots_share_surrounded_by_strangers": 0.295,
+  "spearman_between_the_two_numbers": 0.742,
+  "n_green": 1585
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "chance": {
+  "token_kind": 0.3512,
+  "same_token": 0.0149,
+  "category": 0.5011,
+  "outcome": 0.3899,
+  "repeated_8gram": 0.5,
+  "region": 0.8898,
+  "time_quarter": 0.25
+ },
+ "cross_path_agreement_of_10_nearest_dots": {
+  "pca": {
+   "token_kind": 0.497,
+   "same_token": 0.036,
+   "category": 0.537,
+   "outcome": 0.383,
+   "repeated_8gram": 0.557,
+   "region": 0.892,
+   "time_quarter": 0.261,
+   "queries_used": 19998
+  },
+  "umap": {
+   "token_kind": 0.827,
+   "same_token": 0.332,
+   "category": 0.646,
+   "outcome": 0.412,
+   "repeated_8gram": 0.609,
+   "region": 0.939,
+   "time_quarter": 0.303,
+   "queries_used": 19300
+  },
+  "tsne": {
+   "token_kind": 0.884,
+   "same_token": 0.445,
+   "category": 0.718,
+   "outcome": 0.437,
+   "repeated_8gram": 0.629,
+   "region": 0.961,
+   "time_quarter": 0.332,
+   "queries_used": 19143
+  }
+ },
+ "small_clusters_(<=4 paths)_by_k": {
+  "2": {
+   "2": [
+    43
+   ]
+  },
+  "3": {
+   "3": [
+    43
+   ]
+  },
+  "4": {
+   "4": [
+    43
+   ]
+  },
+  "5": {
+   "3": [
+    62,
+    80,
+    86,
+    92
+   ],
+   "5": [
+    43
+   ]
+  }
+ },
+ "small_cluster_paths_described": {
+  "43": {
+   "stratum": "math-truncated",
+   "length": 16384
+  },
+  "62": {
+   "stratum": "physics-correct",
+   "length": 2835
+  },
+  "80": {
+   "stratum": "physics-correct",
+   "length": 1865
+  },
+  "86": {
+   "stratum": "physics-correct",
+   "length": 5383
+  },
+  "92": {
+   "stratum": "physics-incorrect",
+   "length": 13644
+  }
+ }
+}

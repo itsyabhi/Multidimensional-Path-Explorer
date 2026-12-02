@@ -1,0 +1,18 @@
+{
+ "10": {
+  "spearman_repetition_after_removing_length_and_category_own_vs_partners": 0.35,
+  "shuffled_null_95th_percentile": 0.213
+ },
+ "20": {
+  "spearman_repetition_after_removing_length_and_category_own_vs_partners": 0.347,
+  "shuffled_null_95th_percentile": 0.214
+ },
+ "30": {
+  "spearman_repetition_after_removing_length_and_category_own_vs_partners": 0.294,
+  "shuffled_null_95th_percentile": 0.223
+ },
+ "40": {
+  "spearman_repetition_after_removing_length_and_category_own_vs_partners": 0.326,
+  "shuffled_null_95th_percentile": 0.228
+ }
+}

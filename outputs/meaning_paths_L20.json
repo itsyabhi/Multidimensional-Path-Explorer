@@ -1,0 +1,170 @@
+{
+ "clustering_by_k": {
+  "2": {
+   "sizes": [
+    99,
+    1
+   ],
+   "ARI_category": 0.0,
+   "ARI_outcome": 0.051,
+   "silhouette": 0.293
+  },
+  "3": {
+   "sizes": [
+    70,
+    29,
+    1
+   ],
+   "ARI_category": 0.089,
+   "ARI_outcome": 0.058,
+   "silhouette": 0.318
+  },
+  "4": {
+   "sizes": [
+    59,
+    29,
+    11,
+    1
+   ],
+   "ARI_category": 0.206,
+   "ARI_outcome": 0.009,
+   "silhouette": 0.321
+  },
+  "5": {
+   "sizes": [
+    55,
+    29,
+    11,
+    4,
+    1
+   ],
+   "ARI_category": 0.168,
+   "ARI_outcome": 0.003,
+   "silhouette": 0.219
+  },
+  "6": {
+   "sizes": [
+    34,
+    29,
+    21,
+    11,
+    4,
+    1
+   ],
+   "ARI_category": 0.157,
+   "ARI_outcome": -0.01,
+   "silhouette": 0.284
+  },
+  "7": {
+   "sizes": [
+    34,
+    21,
+    19,
+    11,
+    10,
+    4
+   ],
+   "ARI_category": 0.134,
+   "ARI_outcome": 0.009,
+   "silhouette": 0.301
+  },
+  "8": {
+   "sizes": [
+    34,
+    21,
+    13,
+    11,
+    10,
+    6
+   ],
+   "ARI_category": 0.131,
+   "ARI_outcome": 0.003,
+   "silhouette": 0.327
+  },
+  "9": {
+   "sizes": [
+    23,
+    21,
+    13,
+    11,
+    11,
+    10
+   ],
+   "ARI_category": 0.082,
+   "ARI_outcome": 0.05,
+   "silhouette": 0.352
+  },
+  "10": {
+   "sizes": [
+    23,
+    21,
+    13,
+    11,
+    10,
+    6
+   ],
+   "ARI_category": 0.07,
+   "ARI_outcome": 0.044,
+   "silhouette": 0.345
+  }
+ },
+ "question_text_vs_path_distance_spearman_all_pairs": 0.23,
+ "closest_5_partners_that_are_also_among_5_most_similar_questions": {
+  "observed": 0.24,
+  "chance": 0.051
+ },
+ "question_text_vs_path_distance_spearman_inside_math": 0.223,
+ "question_text_vs_path_distance_spearman_inside_physics": 0.257,
+ "features_vs_outcome (24 incorrect vs 72 correct paths; 0.5 = no information)": {
+  "log_length": {
+   "AUC_incorrect_vs_correct": 0.746,
+   "AUC_after_removing_length_and_category": 0.298
+  },
+  "repeated_8gram_share": {
+   "AUC_incorrect_vs_correct": 0.745,
+   "AUC_after_removing_length_and_category": 0.557
+  },
+  "mean_real_step": {
+   "AUC_incorrect_vs_correct": 0.293,
+   "AUC_after_removing_length_and_category": 0.387
+  },
+  "mean_turning_cosine": {
+   "AUC_incorrect_vs_correct": 0.659,
+   "AUC_after_removing_length_and_category": 0.628
+  },
+  "own_path_neighbour_share": {
+   "AUC_incorrect_vs_correct": 0.699,
+   "AUC_after_removing_length_and_category": 0.585
+  },
+  "mean_tsne_log10_rank": {
+   "AUC_incorrect_vs_correct": 0.273,
+   "AUC_after_removing_length_and_category": 0.425
+  },
+  "share_final_answer": {
+   "AUC_incorrect_vs_correct": 0.41,
+   "AUC_after_removing_length_and_category": 0.374
+  },
+  "share_digit_tokens": {
+   "AUC_incorrect_vs_correct": 0.474,
+   "AUC_after_removing_length_and_category": 0.385
+  },
+  "share_whitespace_tokens": {
+   "AUC_incorrect_vs_correct": 0.343,
+   "AUC_after_removing_length_and_category": 0.306
+  }
+ },
+ "truncated_paths_feature_values": {
+  "log_length": [
+   9.704,
+   9.704,
+   9.704,
+   9.704
+  ],
+  "repeated_8gram_share": [
+   0.513,
+   0.959,
+   0.655,
+   0.567
+  ]
+ }
+}

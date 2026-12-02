@@ -1,0 +1,91 @@
+{
+ "repeated_8gram_share_all_tokens": 0.504,
+ "by_stratum_mean_of_path_shares": {
+  "math-correct": 0.299,
+  "physics-correct": 0.296,
+  "math-incorrect": 0.425,
+  "physics-incorrect": 0.484,
+  "math-truncated": 0.736,
+  "physics-truncated": 0.611
+ },
+ "truncated_paths": {
+  "21": {
+   "stratum": "math-truncated",
+   "share_in_repeated_8grams": 0.513
+  },
+  "43": {
+   "stratum": "math-truncated",
+   "share_in_repeated_8grams": 0.959
+  },
+  "60": {
+   "stratum": "physics-truncated",
+   "share_in_repeated_8grams": 0.655
+  },
+  "66": {
+   "stratum": "physics-truncated",
+   "share_in_repeated_8grams": 0.567
+  }
+ },
+ "path43": {
+  "sample_id": "0519",
+  "longest_repeated_run": [
+   3107,
+   16384,
+   13277
+  ],
+  "loop_period_tokens": 13,
+  "loop_text": " 19? No! 10 + 9 is 19? No! 10 + 9 is 19? No! 10 + 9 is",
+  "cycles_in_run": 1021.3,
+  "drift_same_cycle_position_after_m_cycles": {
+   "1": {
+    "pca100_distance": 0.011,
+    "umap_distance_over_span": 0.0008,
+    "tsne_distance_over_span": 0.0032,
+    "pca_distance_over_span": 0.0174
+   },
+   "2": {
+    "pca100_distance": 0.013,
+    "umap_distance_over_span": 0.001,
+    "tsne_distance_over_span": 0.0041,
+    "pca_distance_over_span": 0.0199
+   },
+   "5": {
+    "pca100_distance": 0.015,
+    "umap_distance_over_span": 0.0019,
+    "tsne_distance_over_span": 0.0072,
+    "pca_distance_over_span": 0.0241
+   },
+   "10": {
+    "pca100_distance": 0.018,
+    "umap_distance_over_span": 0.0034,
+    "tsne_distance_over_span": 0.0123,
+    "pca_distance_over_span": 0.0275
+   },
+   "50": {
+    "pca100_distance": 0.026,
+    "umap_distance_over_span": 0.0176,
+    "tsne_distance_over_span": 0.0488,
+    "pca_distance_over_span": 0.0382
+   },
+   "100": {
+    "pca100_distance": 0.037,
+    "umap_distance_over_span": 0.043,
+    "tsne_distance_over_span": 0.0943,
+    "pca_distance_over_span": 0.0489
+   },
+   "300": {
+    "pca100_distance": 0.06,
+    "umap_distance_over_span": 0.1323,
+    "tsne_distance_over_span": 0.2393,
+    "pca_distance_over_span": 0.0944
+   },
+   "700": {
+    "pca100_distance": 0.086,
+    "umap_distance_over_span": 0.5943,
+    "tsne_distance_over_span": 0.496,
+    "pca_distance_over_span": 0.1294
+   }
+  },
+  "consecutive_tokens_pca100_distance": 0.514
+ }
+}

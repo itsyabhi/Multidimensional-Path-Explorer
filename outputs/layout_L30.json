@@ -1,0 +1,9 @@
+{
+ "layer": 30,
+ "K": 100,
+ "n": 438161,
+ "finite": true,
+ "umap_neighbours": "exact (precomputed)",
+ "umap_s": 2390.9826209545135,
+ "tsne_s": 214.31332683563232
+}

@@ -1,0 +1,174 @@
+{
+ "states_with_token_count_ge_20": 419855,
+ "token_identity_share_of_variance_L20": 0.1806,
+ "neighbours": {
+  "zu_space": {
+   "same_path_first10": 0.6942,
+   "same_token_first10": 0.7225,
+   "same_category_first10": 0.8921,
+   "same_outcome_first10": 0.8401,
+   "mean_abs_time_difference_first10": 0.1902,
+   "same_category_cross_path10": 0.7033,
+   "same_outcome_cross_path10": 0.4417,
+   "same_token_cross_path10": 0.5939,
+   "mean_abs_time_difference_cross_path10": 0.2616,
+   "queries_with_at_least_10_cross_path_neighbours_of_400": 0.941
+  },
+  "residual_space": {
+   "same_path_first10": 0.7368,
+   "same_token_first10": 0.6382,
+   "same_category_first10": 0.9078,
+   "same_outcome_first10": 0.8626,
+   "mean_abs_time_difference_first10": 0.1735,
+   "same_category_cross_path10": 0.6978,
+   "same_outcome_cross_path10": 0.4448,
+   "same_token_cross_path10": 0.5042,
+   "mean_abs_time_difference_cross_path10": 0.2591,
+   "queries_with_at_least_10_cross_path_neighbours_of_400": 0.95
+  },
+  "chance": {
+   "same_path": 0.0201,
+   "same_token": 0.0149,
+   "same_category": 0.501,
+   "same_outcome": 0.3876,
+   "mean_abs_time_difference": 0.3321
+  }
+ },
+ "residual_pca_variance_share_first10": [
+  0.0113,
+  0.0094,
+  0.0081,
+  0.0076,
+  0.0073,
+  0.0063,
+  0.0059,
+  0.0055,
+  0.0053,
+  0.0051
+ ],
+ "residual_pca_variance_first100": 0.2726,
+ "raw_pca_first10": {
+  "eta2_by_category": [
+   0.008,
+   0.003,
+   0.006,
+   0.0,
+   0.0,
+   0.001,
+   0.002,
+   0.033,
+   0.078,
+   0.035
+  ],
+  "eta2_by_outcome": [
+   0.0,
+   0.0,
+   0.001,
+   0.005,
+   0.009,
+   0.021,
+   0.036,
+   0.025,
+   0.081,
+   0.011
+  ],
+  "eta2_by_token_kind": [
+   0.251,
+   0.1,
+   0.183,
+   0.056,
+   0.088,
+   0.134,
+   0.027,
+   0.145,
+   0.02,
+   0.026
+  ],
+  "eta2_by_token_id": [
+   0.61,
+   0.332,
+   0.507,
+   0.403,
+   0.386,
+   0.441,
+   0.271,
+   0.362,
+   0.296,
+   0.256
+  ],
+  "abs_corr_with_time_in_path": [
+   0.009,
+   0.17,
+   0.004,
+   0.013,
+   0.041,
+   0.083,
+   0.226,
+   0.011,
+   0.156,
+   0.075
+  ]
+ },
+ "residual_pca_first10": {
+  "eta2_by_category": [
+   0.012,
+   0.002,
+   0.006,
+   0.006,
+   0.023,
+   0.016,
+   0.06,
+   0.027,
+   0.001,
+   0.058
+  ],
+  "eta2_by_outcome": [
+   0.004,
+   0.021,
+   0.037,
+   0.01,
+   0.03,
+   0.062,
+   0.05,
+   0.002,
+   0.005,
+   0.026
+  ],
+  "eta2_by_token_kind": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "eta2_by_token_id": [
+   0.002,
+   0.001,
+   0.005,
+   0.001,
+   0.007,
+   0.024,
+   0.014,
+   0.002,
+   0.004,
+   0.007
+  ],
+  "abs_corr_with_time_in_path": [
+   0.172,
+   0.041,
+   0.208,
+   0.19,
+   0.073,
+   0.076,
+   0.035,
+   0.036,
+   0.004,
+   0.022
+  ]
+ }
+}

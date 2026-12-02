@@ -1,0 +1,9 @@
+[   0s] token identity explains 0.1806 of the variance
+[  17s] neighbours done
+[  17s] zu space {'same_path_first10': 0.6942, 'same_token_first10': 0.7225, 'same_category_first10': 0.8921, 'same_outcome_first10': 0.8401, 'mean_abs_time_difference_first10': 0.1902, 'same_category_cross_path10': 0.7033, 'same_outcome_cross_path10': 0.4417, 'same_token_cross_path10': 0.5939, 'mean_abs_time_difference_cross_path10': 0.2616, 'queries_with_at_least_10_cross_path_neighbours_of_400': 0.941}
+[  17s] residual space {'same_path_first10': 0.7368, 'same_token_first10': 0.6382, 'same_category_first10': 0.9078, 'same_outcome_first10': 0.8626, 'mean_abs_time_difference_first10': 0.1735, 'same_category_cross_path10': 0.6978, 'same_outcome_cross_path10': 0.4448, 'same_token_cross_path10': 0.5042, 'mean_abs_time_difference_cross_path10': 0.2591, 'queries_with_at_least_10_cross_path_neighbours_of_400': 0.95}
+[  33s] residual PCA done [0.0113, 0.0094, 0.0081, 0.0076, 0.0073]
+[  38s] projected
+[  39s] raw_pca_first10 {'eta2_by_category': [0.008, 0.003, 0.006, 0.0, 0.0], 'eta2_by_outcome': [0.0, 0.0, 0.001, 0.005, 0.009], 'eta2_by_token_kind': [0.251, 0.1, 0.183, 0.056, 0.088], 'eta2_by_token_id': [0.61, 0.332, 0.507, 0.403, 0.386], 'abs_corr_with_time_in_path': [0.009, 0.17, 0.004, 0.013, 0.041]}
+[  39s] residual_pca_first10 {'eta2_by_category': [0.012, 0.002, 0.006, 0.006, 0.023], 'eta2_by_outcome': [0.004, 0.021, 0.037, 0.01, 0.03], 'eta2_by_token_kind': [0.0, 0.0, 0.0, 0.0, 0.0], 'eta2_by_token_id': [0.002, 0.001, 0.005, 0.001, 0.007], 'abs_corr_with_time_in_path': [0.172, 0.041, 0.208, 0.19, 0.073]}
+[  39s] done

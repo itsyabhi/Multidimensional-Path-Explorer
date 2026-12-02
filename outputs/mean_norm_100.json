@@ -1,0 +1,98 @@
+{
+ "n_paths": 100,
+ "n_states": 438161,
+ "layers": {
+  "10": {
+   "median_norm": 64.01970672607422,
+   "norm_p1_p99_max": [
+    50.198577880859375,
+    83.31232452392578,
+    128.3050994873047
+   ],
+   "A_raw_mean_norm": 54.08818637559673,
+   "A_ratio_rawmean_over_median_norm": 0.8448677624692627,
+   "B_unit_mean_norm": 0.8475592117166938,
+   "B_variance_left_after_centring": 0.28164338263417665,
+   "C_dim731_share_of_unit_mean_sq": 0.8927841177087109,
+   "D_path_mean_vs_global_mean_dist_mean_median_max": [
+    0.11309099788436361,
+    0.10635001431122398,
+    0.23307565849492692
+   ],
+   "D_path_mean_cosine_to_global_min_median_max": [
+    0.9687123797628521,
+    0.9922428352306005,
+    0.9972307748035777
+   ]
+  },
+  "20": {
+   "median_norm": 110.14698791503906,
+   "norm_p1_p99_max": [
+    81.06986999511719,
+    143.0599365234375,
+    13439.103515625
+   ],
+   "A_raw_mean_norm": 87.04263454922729,
+   "A_ratio_rawmean_over_median_norm": 0.7902407155824077,
+   "B_unit_mean_norm": 0.7794745838125886,
+   "B_variance_left_after_centring": 0.3924193731901918,
+   "C_dim731_share_of_unit_mean_sq": 0.8503493863962854,
+   "D_path_mean_vs_global_mean_dist_mean_median_max": [
+    0.15918079688424,
+    0.1542426017133633,
+    0.39046717462934244
+   ],
+   "D_path_mean_cosine_to_global_min_median_max": [
+    0.8936219053179851,
+    0.9803955251157903,
+    0.9936249807102028
+   ]
+  },
+  "30": {
+   "median_norm": 422.0773010253906,
+   "norm_p1_p99_max": [
+    305.2849426269531,
+    524.4429931640625,
+    13754.1455078125
+   ],
+   "A_raw_mean_norm": 310.39990466547897,
+   "A_ratio_rawmean_over_median_norm": 0.7354100869944826,
+   "B_unit_mean_norm": 0.731545966873599,
+   "B_variance_left_after_centring": 0.4648404983509713,
+   "C_dim731_share_of_unit_mean_sq": 0.8512038436666353,
+   "D_path_mean_vs_global_mean_dist_mean_median_max": [
+    0.1833654868083853,
+    0.17293790831806508,
+    0.34264368977862214
+   ],
+   "D_path_mean_cosine_to_global_min_median_max": [
+    0.917963499435958,
+    0.9726138961022446,
+    0.9904353493786575
+   ]
+  },
+  "40": {
+   "median_norm": 1706.0169677734375,
+   "norm_p1_p99_max": [
+    970.7815551757812,
+    3697.840576171875,
+    5777.8037109375
+   ],
+   "A_raw_mean_norm": 1438.8824478634356,
+   "A_ratio_rawmean_over_median_norm": 0.8434162584803331,
+   "B_unit_mean_norm": 0.7512985017353098,
+   "B_variance_left_after_centring": 0.4355505612902788,
+   "C_dim731_share_of_unit_mean_sq": 0.9126847538613628,
+   "D_path_mean_vs_global_mean_dist_mean_median_max": [
+    0.22811603587600945,
+    0.20709022387216552,
+    0.5150390961082125
+   ],
+   "D_path_mean_cosine_to_global_min_median_max": [
+    0.7344423210547506,
+    0.9627674788201844,
+    0.990800743956445
+   ]
+  }
+ }
+}

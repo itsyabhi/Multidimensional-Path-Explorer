@@ -1,0 +1,59 @@
+[    34s] pool prepared
+[    34s] device mps
+[    64s] block 1/54; elapsed 0.5 min; ETA 26.2 min
+[    64s] pilot check after first block: None
+[    88s] block 2/54; elapsed 0.9 min; ETA 23.2 min
+[   114s] block 3/54; elapsed 1.3 min; ETA 22.6 min
+[   141s] block 4/54; elapsed 1.8 min; ETA 22.3 min
+[   168s] block 5/54; elapsed 2.2 min; ETA 21.9 min
+[   195s] block 6/54; elapsed 2.7 min; ETA 21.5 min
+[   222s] block 7/54; elapsed 3.1 min; ETA 21.0 min
+[   248s] block 8/54; elapsed 3.6 min; ETA 20.5 min
+[   275s] block 9/54; elapsed 4.0 min; ETA 20.1 min
+[   305s] block 10/54; elapsed 4.5 min; ETA 19.9 min
+[   334s] block 11/54; elapsed 5.0 min; ETA 19.5 min
+[   363s] block 12/54; elapsed 5.5 min; ETA 19.2 min
+[   392s] block 13/54; elapsed 6.0 min; ETA 18.8 min
+[   422s] block 14/54; elapsed 6.5 min; ETA 18.5 min
+[   450s] block 15/54; elapsed 6.9 min; ETA 18.0 min
+[   478s] block 16/54; elapsed 7.4 min; ETA 17.6 min
+[   506s] block 17/54; elapsed 7.9 min; ETA 17.1 min
+[   533s] block 18/54; elapsed 8.3 min; ETA 16.6 min
+[   563s] block 19/54; elapsed 8.8 min; ETA 16.2 min
+[   591s] block 20/54; elapsed 9.3 min; ETA 15.8 min
+[   618s] block 21/54; elapsed 9.7 min; ETA 15.3 min
+[   643s] block 22/54; elapsed 10.2 min; ETA 14.8 min
+[   668s] block 23/54; elapsed 10.6 min; ETA 14.2 min
+[   694s] block 24/54; elapsed 11.0 min; ETA 13.7 min
+[   720s] block 25/54; elapsed 11.4 min; ETA 13.3 min
+[   747s] block 26/54; elapsed 11.9 min; ETA 12.8 min
+[   774s] block 27/54; elapsed 12.3 min; ETA 12.3 min
+[   801s] block 28/54; elapsed 12.8 min; ETA 11.9 min
+[   832s] block 29/54; elapsed 13.3 min; ETA 11.5 min
+[   865s] block 30/54; elapsed 13.8 min; ETA 11.1 min
+[   894s] block 31/54; elapsed 14.3 min; ETA 10.6 min
+[   923s] block 32/54; elapsed 14.8 min; ETA 10.2 min
+[   952s] block 33/54; elapsed 15.3 min; ETA 9.7 min
+[   980s] block 34/54; elapsed 15.8 min; ETA 9.3 min
+[  1006s] block 35/54; elapsed 16.2 min; ETA 8.8 min
+[  1032s] block 36/54; elapsed 16.6 min; ETA 8.3 min
+[  1058s] block 37/54; elapsed 17.1 min; ETA 7.8 min
+[  1085s] block 38/54; elapsed 17.5 min; ETA 7.4 min
+[  1111s] block 39/54; elapsed 17.9 min; ETA 6.9 min
+[  1137s] block 40/54; elapsed 18.4 min; ETA 6.4 min
+[  1163s] block 41/54; elapsed 18.8 min; ETA 6.0 min
+[  1191s] block 42/54; elapsed 19.3 min; ETA 5.5 min
+[  1219s] block 43/54; elapsed 19.7 min; ETA 5.1 min
+[  1246s] block 44/54; elapsed 20.2 min; ETA 4.6 min
+[  1273s] block 45/54; elapsed 20.7 min; ETA 4.1 min
+[  1301s] block 46/54; elapsed 21.1 min; ETA 3.7 min
+[  1328s] block 47/54; elapsed 21.6 min; ETA 3.2 min
+[  1354s] block 48/54; elapsed 22.0 min; ETA 2.7 min
+[  1380s] block 49/54; elapsed 22.4 min; ETA 2.3 min
+[  1406s] block 50/54; elapsed 22.9 min; ETA 1.8 min
+[  1431s] block 51/54; elapsed 23.3 min; ETA 1.4 min
+[  1458s] block 52/54; elapsed 23.7 min; ETA 0.9 min
+[  1484s] block 53/54; elapsed 24.2 min; ETA 0.5 min
+[  1498s] block 54/54; elapsed 24.4 min; ETA 0.0 min
+[  1595s] checks {"pilot_all_states": null, "float64_brute_force_8_states_x_15_slots": {"slots_that_differ": 15, "of": 120, "max_difference_in_rank": 4}, "all_counts_at_least_1": true}
+[  1595s] done; pool deleted

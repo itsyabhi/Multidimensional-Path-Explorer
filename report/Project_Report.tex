@@ -1,0 +1,54 @@
+\documentclass[9pt]{extarticle}
+\usepackage[a4paper,margin=1.3cm,top=1.1cm,bottom=1.0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{1pt}
+\setlist{nosep,leftmargin=1.1em,itemsep=0.3pt}
+\newcommand{\rsec}[1]{\vspace{2.5pt}{\bfseries\large #1}\par\vspace{0.5pt}}
+\pagestyle{empty}\emergencystretch=3em
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Path Explorer: Interactive Visual Exploration of LLM Token Trajectories Projected to 2D}\\[2pt]
+Abhinav Yadav, Garima Papnai \quad|\quad Graphics course project, IISc
+\end{center}
+
+\rsec{Problem statement}
+When a language model writes an answer it passes through thousands of hidden states, one per token, so each answer is a long path in a 5{,}120-dimensional space. We want to look at hundreds of such paths together and find patterns: groups, outliers and repeated structure. Squeezing them to 2D with PCA, UMAP or t-SNE distorts distances and neighbourhoods, and drawing every line gives an unreadable hairball. Our project builds a linked, interactive viewer for a large set of such paths that also tells the user where each 2D picture can and cannot be trusted. Data: Qwen3-14B on 1{,}000 MMLU-Pro math/physics questions (3.4M states, 4 layers); we develop on 100 paths (438{,}161 states) per layer.
+
+\rsec{Related work}
+\begin{itemize}
+\item T.~Munz-K\"orner, D.~Weiskopf. Exploring visual quality of multidimensional time series projections. \emph{Visual Informatics} 8(2):27--42, 2024.
+\item L.~McInnes, J.~Healy, J.~Melville. UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction. arXiv:1802.03426, 2018.
+\item L.~van der Maaten, G.~Hinton. Visualizing data using t-SNE. \emph{Journal of Machine Learning Research} 9:2579--2605, 2008.
+\item P.~G.~Poli\v{c}ar, M.~Stra\v{z}ar, B.~Zupan. openTSNE: A modular Python library for t-SNE dimensionality reduction and embedding. \emph{Journal of Statistical Software} 109(3), 2024.
+\item A.~Yang et al. Qwen3 Technical Report. arXiv:2505.09388, 2025.\quad Y.~Wang et al. MMLU-Pro: A more robust and challenging multi-task language understanding benchmark. NeurIPS Datasets and Benchmarks, 2024.
+\end{itemize}
+
+\rsec{Work completed}
+\begin{itemize}
+\item Data audit of all 1{,}000 paths; stratified 100-path subset (oversampling rare incorrect/truncated answers); found 87 extreme-norm states (0.02\%).
+\item Preparation: unit-normalise, per-dimension z-score, re-normalise (5 variants compared by neighbour agreement); original vector length kept as an attribute.
+\item Exact 10-nearest-neighbour lists in full 5{,}120-D for all 438k states $\times$ 4 layers (GPU, checked against float64 brute force).
+\item PCA, UMAP and t-SNE layouts of all states for layers 10/20/30/40 (UMAP 11--51 min, t-SNE 3--6 min per layer).
+\item \textbf{Our own projection-quality measure.} The paper's qs1 failed at our scale (negative for 96--99.9\% of states), so we devised a scale-free \emph{true-neighbour rank}: where each state's 5 exact high-D neighbours land in the 2D distance order. It is not from the paper. We also compute the paper's qs2 (5-neighbour overlap) offline as a strict companion (not in the app), and re-checked both with noise, shuffled-layout and seed-repeat tests. The reverse direction, \emph{false closeness} (real-space rank of a dot's 5 nearest 2D dots), was added after we found the rank measure is one-sided; computed so far for layer 20, other layers running.
+\item Pilots of the paper's qs1, step metrics qc1/qc2 and line crossings; dropped because they gave no useful signal at our scale (kept as documented negative results).
+\item Browser app (raw WebGL, no libraries): 3 linked views (PCA/UMAP/t-SNE) of 438k points; brush and click selection; per-path lines with display-only smoothing; layer switch; colouring by path type, position, vector length, true-neighbour rank, false closeness, token region/kind, repeated stretch; filters; per-path timeline strips; overview of the 100 paths with outlier flag; decoded token text with a pinned reading panel; speed profiled and fixed.
+\item Full audit: 48 data checks and 73 app checks pass; bugs found and fixed (split multi-byte characters, GPU buffer leak).
+\end{itemize}
+
+\rsec{Results and evaluation}
+\begin{itemize}
+\item \textbf{Neighbour preservation} (median rank of the 5 true neighbours among 438k states, layers 10/20/30/40): PCA 1972/8571/7018/4981, UMAP 15/52/45/35, t-SNE 7/10/9/10. Offline qs2 (0 good, 1 bad, mean): PCA $\approx$0.99, UMAP 0.75--0.86, t-SNE 0.58--0.65. t-SNE keeps neighbourhoods best, PCA almost none. The method ranking is stable across seeds (gap 0.31 vs seed noise $\le$0.005 in log$_{10}$ rank).
+\item Part of the loss occurs before 2D: the first 100 PCA columns keep only 60--69\% of true neighbours (qs2 ceiling 0.38 vs 0.64 for t-SNE). UMAP is asymmetric: it keeps true neighbours but puts strangers close (median real rank of a point's 2D neighbours 386 vs 11 for t-SNE).
+\item \textbf{Patterns found:} (i) pictures are dominated by token identity (same-token neighbours 69--94\%, token kind explains 22--42\% of PC1), then problem category, then repetition; outcome and time are near chance. (ii) Path 43 is a clear outlier: an exact 13-token loop repeated 1{,}021 times, seen as thin drifting curves. (iii) Incorrect/truncated answers repeat more text (43--74\% vs $\sim$30\%), but this is mostly a length effect. (iv) The 100 paths form a continuum rather than clean clusters; paths on similar questions are somewhat closer ($\rho$=0.23).
+\item \textbf{Interaction:} mouse-move redraw 0.3 ms; 60 selected smoothed paths 8 ms per view (raw lines 25 ms). No user study yet.
+\end{itemize}
+
+\rsec{Discussion}
+\textbf{Most difficult:} making the quality measures meaningful at this scale. The paper's measures assume about 1{,}000 points; with 438k states in 5{,}120-D, global distance scaling made qs1 negative for 96--99.9\% of states, step metrics showed every step as a jump, and crossings carried no information against a fair near-miss baseline. Each had to be tested, rejected and replaced by a scale-free rank measure, and exact neighbours cost hours of GPU time per layer. \textbf{Most exciting:} linked brushing with the timeline and reading panel: clicking a strange region in the picture shows the exact tokens behind it. It exposed the 13-token loop and showed that much apparent structure is token identity, an honest finding we could not have reached from the 2D pictures alone.
+
+\rsec{Responsibilities of team members}
+\textbf{Abhinav Yadav:} data audit, preparation and subset selection, exact neighbour search, layouts, quality measures and pilots, app implementation, documentation.
+\textbf{Garima Papnai:} [to be filled in by the team].
+\end{document}

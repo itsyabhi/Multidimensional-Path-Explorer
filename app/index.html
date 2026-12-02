@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Path Explorer</title>
+<style>
+:root{--bg:#0b0e13;--panel:#141922;--panel2:#1b2230;--line:#2a3345;--text:#e6e9ef;--muted:#9aa5b8;--accent:#6ea8fe}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0 8px 0 0;font-weight:650}
+label{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;white-space:nowrap}
+select,button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font:inherit}
+button{cursor:pointer}button:hover{border-color:var(--accent)}
+input[type=range]{width:110px;accent-color:var(--accent)}
+.val{color:var(--text);min-width:2.2em;display:inline-block}
+main{padding:12px 16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.view{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;min-width:0}
+.vh{padding:6px 10px;border-bottom:1px solid var(--line)}
+.vh b{font-size:14px}.vh span{display:block;color:var(--muted);font-size:12px}
+.stage{position:relative;width:100%;aspect-ratio:1/1;background:#07090d}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage canvas.top{cursor:crosshair}
+.below{padding:0 16px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:0}
+.card h2{font-size:13px;margin:0 0 6px;color:var(--muted);font-weight:600;text-transform:none}
+.row{display:flex;gap:8px;align-items:center;padding:3px 4px;border-radius:5px;cursor:pointer;font-size:13px}
+.row:hover{background:var(--panel2)}.row.sel{outline:1px solid var(--accent)}
+.sw{width:11px;height:11px;border-radius:3px;flex:none}
+.chip{display:inline-flex;gap:6px;align-items:center;margin:2px 4px 2px 0;padding:2px 8px;border:1px solid var(--line);border-radius:999px;font-size:12px;cursor:pointer}
+.muted{color:var(--muted);font-size:12px}
+.grad{height:10px;border-radius:5px;margin:6px 0 2px}
+#brushList{max-height:340px;overflow-y:auto;padding-right:4px}
+#tlBody canvas{width:100%;display:block;cursor:crosshair;border-radius:4px}
+.tlh{display:flex;gap:8px;align-items:center;font-size:13px;margin:10px 0 3px}
+.tlcard{margin:0 16px 12px}
+#ovCanvas{width:100%;height:440px;display:block;background:#07090d;border-radius:6px;cursor:pointer}
+.fl{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;width:100%;padding-top:2px}
+.fl label{color:var(--text)}
+.fl .sw{display:inline-block}
+#reading{height:260px;overflow:auto;position:relative;font:12px/1.6 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-word;background:#07090d;border-radius:6px;padding:8px}
+.tk{cursor:pointer;border-radius:3px}.tk:hover{background:#2a3345}.tk.cur{background:#6ea8fe;color:#000}
+#readTitle{min-height:2.9em}
+#readQ{min-height:4.8em;max-height:4.8em;overflow:auto;margin-bottom:6px}
+#tip code{background:#1b2230;padding:0 4px;border-radius:3px}
+#tip{position:fixed;pointer-events:none;background:#000d;border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-size:12px;display:none;z-index:5;max-width:280px}
+#loading{position:fixed;inset:0;background:#0b0e13e6;display:none;align-items:center;justify-content:center;font-size:16px;z-index:9}
+@media (max-width:900px){main,.below{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Path Explorer</h1>
+  <label>Layer <select id="layer"><option>10</option><option selected>20</option><option>30</option><option>40</option></select></label>
+  <label>Colour by <select id="mode">
+    <option value="type">path type</option><option value="pos">position in path</option>
+    <option value="region">region (thinking / final answer)</option><option value="kind">token kind (word, digit, …)</option>
+    <option value="rep">repeated stretch (loops, repeated text)</option>
+    <option value="norm">original vector length</option><option value="trust">true neighbours kept close (rank)</option><option value="fc">strangers placed close (rank of the nearest dots)</option><option value="both">both directions (the worse of the two)</option></select></label>
+  <label>Dot size <input id="size" type="range" min="1" max="6" step="0.5" value="2"><span class="val" id="sizev">2</span></label>
+  <label>Opacity <input id="alpha" type="range" min="0.05" max="1" step="0.05" value="0.35"><span class="val" id="alphav">0.35</span></label>
+  <label>Line smoothing <input id="smooth" type="range" min="1" max="101" step="2" value="21"><span class="val" id="smoothv">21</span></label>
+  <label><input id="fade" type="checkbox"> fade unreliable dots (lost neighbours or close strangers)</label>
+  <button id="clearBrush">Clear area</button><button id="clearPaths">Clear paths</button><button id="resetViews">Reset views</button>
+  <div class="fl" id="filters"></div>
+</header>
+<main id="views"></main>
+<section class="card tlcard"><h2 id="readTitle">Text around the token you point at</h2>
+  <div class="muted" style="margin-bottom:6px"><button id="unpin">Unpin token</button> Click a dot, a word below, or the timeline to PIN a token: the text and a yellow ring in all three pictures then stay fixed while you move the mouse. Esc or this button releases it.</div>
+  <div id="readQ" class="muted"></div>
+  <div id="reading" class="muted">Point at a dot in a picture (or at the timeline) to read the text around that token. Click a word here to mark that token in all three pictures. Tokens are word pieces, so you will see fragments, spaces and ↵ (new line).</div></section>
+<section class="card tlcard"><h2>Overview of the 100 paths: which paths visit similar places (layout of paths, one circle per path)</h2>
+  <div class="fl" style="margin-bottom:6px"><label>Colour circles by <select id="ovColor"><option value="type">path type</option><option value="outcome">outcome (correct / incorrect / truncated)</option><option value="rep">share of repeated text</option><option value="length">length</option><option value="isolation">isolation (distance to the closest partner paths)</option></select></label><span id="ovLegend" class="muted"></span></div>
+  <canvas id="ovCanvas"></canvas>
+  <p class="muted">Circle size = path length; colour = the choice above. Share of repeated text rises with length (correlation 0.89), so that colouring mostly shows length. Red dashed ring = outlier: the path that is separated from all other paths at the top split of the path tree. Two circles close together share many true nearest neighbours (computed from the exact 5,120-number neighbour lists, independent of the three pictures above), so those paths visit similar places. Hover a circle to see its three most related paths (exact, from the lists); click to select it. After you drag a box in a picture, circles of paths outside the box fade and the others are bright in proportion to how much of the path is inside. White ring = path of the dot you are pointing at. The layout is an approximation: about a third of a path's 5 closest partners stay among its 5 nearest circles (chance: 5%), so trust the hover list over the distances.</p></section>
+<section class="card tlcard"><h2>Timeline of the selected paths: where along each path the pictures can be trusted</h2>
+  <div id="tlBody" class="muted">Select a path (click a dot, or click a path in the list) to see its timeline here.</div>
+  <p class="muted" id="tlNote">Left = first token, right = last token. Rows 'kept ...': colour = whether the true neighbours stayed close at that token in that picture (green: kept, red: lost). Rows 'close ...' (when available): whether the nearest dots of that token in that picture are real neighbours (green) or strangers (red). Row "length": original vector length. Row "repeat": orange = tokens inside text that repeats (loops, repeated phrases). Row "in box": white = tokens inside your dragged box. Hover the strip to see the same token in all three pictures.</p></section>
+
+<div class="below">
+  <div class="card"><h2 id="brushTitle">Paths in the dragged area</h2><div id="brushList" class="muted">Drag a box in any picture. The same states light up in all three pictures.</div></div>
+  <div class="card"><h2>Selected paths (lines are drawn only for these)</h2><div id="chips" class="muted">Click a dot, or click a path in the list.</div></div>
+  <div class="card"><h2>Legend and how to use</h2><div id="legend"></div>
+    <p class="muted">Drag = box select · Shift+drag = pan · wheel = zoom · double-click = reset · click a dot = select its path · Esc = clear area.</p>
+    <p class="muted">The data is 100 of 1,000 paths, deliberately over-sampling incorrect and truncated ones (so group sizes are not natural proportions). Each dot is one token; each picture is a different way to flatten 5,120 numbers to 2. The rank colouring checks ONE direction only: whether the true nearest neighbours stayed close. A green dot can still sit among strangers (in UMAP about 1 green dot in 6, in t-SNE about 1 in 50); sparse regions and short paths also score worse for reasons not caused by the picture.</p></div>
+</div>
+<div id="tip"></div><div id="loading">Loading…</div>
+<script>document.write('<script src="app.js?v=' + Date.now() + '"><\/script>');</script>
+</body>
+</html>

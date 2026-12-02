@@ -1,0 +1,67 @@
+{
+ "n_segments": 14708,
+ "baseline_random_distance_pct_5_25_50_75_95": [
+  1.132,
+  1.212,
+  1.261,
+  1.306,
+  1.364
+ ],
+ "baseline_true_neighbour_distance_pct_5_25_50_75_95": [
+  0.501,
+  0.698,
+  0.834,
+  0.957,
+  1.129
+ ],
+ "layouts": {
+  "pca": {
+   "segment_length_median_over_median_random_pair_distance_in_picture": 0.3603,
+   "n_crossings": 3143739,
+   "crossings_per_segment": 427.49,
+   "share_between_different_paths": 0.651,
+   "segments_with_0_crossings": 0.0,
+   "crossing_hd_distance_pct_5_25_50_75_95": [
+    1.034,
+    1.153,
+    1.215,
+    1.268,
+    1.335
+   ],
+   "share_crossings_below_true_neighbour_median": 0.007,
+   "share_crossings_above_random_median": 0.281
+  },
+  "umap": {
+   "segment_length_median_over_median_random_pair_distance_in_picture": 0.6292,
+   "n_crossings": 9512012,
+   "crossings_per_segment": 1293.45,
+   "share_between_different_paths": 0.644,
+   "segments_with_0_crossings": 0.001,
+   "crossing_hd_distance_pct_5_25_50_75_95": [
+    1.082,
+    1.18,
+    1.233,
+    1.278,
+    1.335
+   ],
+   "share_crossings_below_true_neighbour_median": 0.005,
+   "share_crossings_above_random_median": 0.342
+  },
+  "tsne": {
+   "segment_length_median_over_median_random_pair_distance_in_picture": 0.4668,
+   "n_crossings": 5640972,
+   "crossings_per_segment": 767.06,
+   "share_between_different_paths": 0.634,
+   "segments_with_0_crossings": 0.007,
+   "crossing_hd_distance_pct_5_25_50_75_95": [
+    1.045,
+    1.159,
+    1.214,
+    1.263,
+    1.324
+   ],
+   "share_crossings_below_true_neighbour_median": 0.007,
+   "share_crossings_above_random_median": 0.263
+  }
+ }
+}

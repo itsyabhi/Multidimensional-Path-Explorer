@@ -1,0 +1,54 @@
+{
+ "21": {
+  "true_neighbour_median_distance": 0.436,
+  "layouts": {
+   "pca": {
+    "crossings_used": 5000,
+    "crossing_median_distance": 0.598,
+    "near_miss_median_distance": 0.602,
+    "crossing_share_below_true_neighbour_median": 0.068,
+    "near_miss_share_below_true_neighbour_median": 0.06
+   },
+   "umap": {
+    "crossings_used": 5000,
+    "crossing_median_distance": 0.625,
+    "near_miss_median_distance": 0.63,
+    "crossing_share_below_true_neighbour_median": 0.03,
+    "near_miss_share_below_true_neighbour_median": 0.026
+   },
+   "tsne": {
+    "crossings_used": 5000,
+    "crossing_median_distance": 0.596,
+    "near_miss_median_distance": 0.602,
+    "crossing_share_below_true_neighbour_median": 0.057,
+    "near_miss_share_below_true_neighbour_median": 0.06
+   }
+  }
+ },
+ "101": {
+  "true_neighbour_median_distance": 0.278,
+  "layouts": {
+   "pca": {
+    "crossings_used": 5000,
+    "crossing_median_distance": 0.341,
+    "near_miss_median_distance": 0.347,
+    "crossing_share_below_true_neighbour_median": 0.327,
+    "near_miss_share_below_true_neighbour_median": 0.326
+   },
+   "umap": {
+    "crossings_used": 5000,
+    "crossing_median_distance": 0.342,
+    "near_miss_median_distance": 0.346,
+    "crossing_share_below_true_neighbour_median": 0.27,
+    "near_miss_share_below_true_neighbour_median": 0.249
+   },
+   "tsne": {
+    "crossings_used": 5000,
+    "crossing_median_distance": 0.31,
+    "near_miss_median_distance": 0.318,
+    "crossing_share_below_true_neighbour_median": 0.393,
+    "near_miss_share_below_true_neighbour_median": 0.37
+   }
+  }
+ }
+}

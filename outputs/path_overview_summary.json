@@ -1,0 +1,22 @@
+{
+ "10": {
+  "spearman_path_distance_vs_layout_distance": 0.76,
+  "share_of_5_closest_partners_kept_in_5_nearest_in_layout": 0.36,
+  "chance": 0.051
+ },
+ "20": {
+  "spearman_path_distance_vs_layout_distance": 0.751,
+  "share_of_5_closest_partners_kept_in_5_nearest_in_layout": 0.326,
+  "chance": 0.051
+ },
+ "30": {
+  "spearman_path_distance_vs_layout_distance": 0.733,
+  "share_of_5_closest_partners_kept_in_5_nearest_in_layout": 0.298,
+  "chance": 0.051
+ },
+ "40": {
+  "spearman_path_distance_vs_layout_distance": 0.721,
+  "share_of_5_closest_partners_kept_in_5_nearest_in_layout": 0.35,
+  "chance": 0.051
+ }
+}

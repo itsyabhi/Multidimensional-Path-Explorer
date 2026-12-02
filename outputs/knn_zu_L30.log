@@ -1,0 +1,70 @@
+[      1s] prepare path 10/100
+[      4s] prepare path 20/100
+[      8s] prepare path 30/100
+[     12s] prepare path 40/100
+[     20s] prepare path 50/100
+[     26s] prepare path 60/100
+[     32s] prepare path 70/100
+[     35s] prepare path 80/100
+[     38s] prepare path 90/100
+[     43s] prepare path 100/100
+[     43s] prepared outputs/work/zu_L30.f32
+[     43s] device mps
+[     72s] block 1/54 done; elapsed 0.5 min; ETA 25.3 min
+[    261s] verify first block: 16 states, worst |distance diff| = 5.19e-06, neighbour-set differences (ties allowed) = 0
+[    287s] block 2/54 done; elapsed 4.1 min; ETA 105.4 min
+[    310s] block 3/54 done; elapsed 4.4 min; ETA 75.4 min
+[    332s] block 4/54 done; elapsed 4.8 min; ETA 60.1 min
+[    354s] block 5/54 done; elapsed 5.2 min; ETA 50.8 min
+[    377s] block 6/54 done; elapsed 5.6 min; ETA 44.5 min
+[    400s] block 7/54 done; elapsed 5.9 min; ETA 39.9 min
+[    423s] block 8/54 done; elapsed 6.3 min; ETA 36.4 min
+[    447s] block 9/54 done; elapsed 6.7 min; ETA 33.6 min
+[    471s] block 10/54 done; elapsed 7.1 min; ETA 31.3 min
+[    495s] block 11/54 done; elapsed 7.5 min; ETA 29.4 min
+[    519s] block 12/54 done; elapsed 7.9 min; ETA 27.8 min
+[    544s] block 13/54 done; elapsed 8.3 min; ETA 26.3 min
+[    569s] block 14/54 done; elapsed 8.8 min; ETA 25.0 min
+[    594s] block 15/54 done; elapsed 9.2 min; ETA 23.9 min
+[    622s] block 16/54 done; elapsed 9.6 min; ETA 22.9 min
+[    653s] block 17/54 done; elapsed 10.2 min; ETA 22.1 min
+[    684s] block 18/54 done; elapsed 10.7 min; ETA 21.3 min
+[    714s] block 19/54 done; elapsed 11.2 min; ETA 20.6 min
+[    745s] block 20/54 done; elapsed 11.7 min; ETA 19.9 min
+[    776s] block 21/54 done; elapsed 12.2 min; ETA 19.2 min
+[    808s] block 22/54 done; elapsed 12.7 min; ETA 18.5 min
+[    840s] block 23/54 done; elapsed 13.3 min; ETA 17.9 min
+[    873s] block 24/54 done; elapsed 13.8 min; ETA 17.3 min
+[    903s] block 25/54 done; elapsed 14.3 min; ETA 16.6 min
+[    930s] block 26/54 done; elapsed 14.8 min; ETA 15.9 min
+[    957s] block 27/54 done; elapsed 15.2 min; ETA 15.2 min
+[    984s] block 28/54 done; elapsed 15.7 min; ETA 14.6 min
+[   1011s] block 29/54 done; elapsed 16.1 min; ETA 13.9 min
+[   1038s] block 30/54 done; elapsed 16.6 min; ETA 13.3 min
+[   1065s] block 31/54 done; elapsed 17.0 min; ETA 12.6 min
+[   1092s] block 32/54 done; elapsed 17.5 min; ETA 12.0 min
+[   1119s] block 33/54 done; elapsed 17.9 min; ETA 11.4 min
+[   1146s] block 34/54 done; elapsed 18.4 min; ETA 10.8 min
+[   1173s] block 35/54 done; elapsed 18.8 min; ETA 10.2 min
+[   1201s] block 36/54 done; elapsed 19.3 min; ETA 9.6 min
+[   1229s] block 37/54 done; elapsed 19.8 min; ETA 9.1 min
+[   1259s] block 38/54 done; elapsed 20.3 min; ETA 8.5 min
+[   1290s] block 39/54 done; elapsed 20.8 min; ETA 8.0 min
+[   1322s] block 40/54 done; elapsed 21.3 min; ETA 7.5 min
+[   1354s] block 41/54 done; elapsed 21.8 min; ETA 6.9 min
+[   1386s] block 42/54 done; elapsed 22.4 min; ETA 6.4 min
+[   1418s] block 43/54 done; elapsed 22.9 min; ETA 5.9 min
+[   1451s] block 44/54 done; elapsed 23.5 min; ETA 5.3 min
+[   1483s] block 45/54 done; elapsed 24.0 min; ETA 4.8 min
+[   1516s] block 46/54 done; elapsed 24.5 min; ETA 4.3 min
+[   1548s] block 47/54 done; elapsed 25.1 min; ETA 3.7 min
+[   1581s] block 48/54 done; elapsed 25.6 min; ETA 3.2 min
+[   1613s] block 49/54 done; elapsed 26.2 min; ETA 2.7 min
+[   1646s] block 50/54 done; elapsed 26.7 min; ETA 2.1 min
+[   1679s] block 51/54 done; elapsed 27.3 min; ETA 1.6 min
+[   1712s] block 52/54 done; elapsed 27.8 min; ETA 1.1 min
+[   1746s] block 53/54 done; elapsed 28.4 min; ETA 0.5 min
+[   1763s] block 54/54 done; elapsed 28.7 min; ETA 0.0 min
+[   2325s] verify end: 48 states, worst |distance diff| = 8.17e-06, neighbour-set differences (ties allowed) = 0
+[   2325s] checks {"first_block": {"n": 16, "worst_abs_distance_diff": 5.185604095458984e-06, "neighbour_set_differences": 0}, "final_random_states": {"n": 48, "worst_abs_distance_diff": 8.165836334228516e-06, "neighbour_set_differences": 0}, "no_self_neighbour": true, "no_unfilled_slots": true}
+[   2325s] done; pool file deleted

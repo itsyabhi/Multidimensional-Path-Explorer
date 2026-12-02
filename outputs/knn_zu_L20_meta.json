@@ -1,0 +1,23 @@
+{
+ "layer": 20,
+ "n_states": 438161,
+ "k": 10,
+ "device": "mps",
+ "preparation": "zu",
+ "minutes_this_run": 32.31231198310852,
+ "checks": {
+  "first_block": {
+   "n": 16,
+   "worst_abs_distance_diff": 7.0035457611083984e-06,
+   "neighbour_set_differences": 0
+  },
+  "final_random_states": {
+   "n": 48,
+   "worst_abs_distance_diff": 5.27501106262207e-06,
+   "neighbour_set_differences": 0
+  },
+  "no_self_neighbour": true,
+  "no_unfilled_slots": true
+ },
+ "note": "global state id = path offset (file order of subset_100.json) + token index"
+}

@@ -1,0 +1,58 @@
+{
+ "10": {
+  "top_split_sizes": [
+   99,
+   1
+  ],
+  "outliers": [
+   43
+  ],
+  "isolation_min_median_max": [
+   0.024,
+   0.037,
+   0.34
+  ]
+ },
+ "20": {
+  "top_split_sizes": [
+   99,
+   1
+  ],
+  "outliers": [
+   43
+  ],
+  "isolation_min_median_max": [
+   0.023,
+   0.039,
+   0.389
+  ]
+ },
+ "30": {
+  "top_split_sizes": [
+   99,
+   1
+  ],
+  "outliers": [
+   43
+  ],
+  "isolation_min_median_max": [
+   0.022,
+   0.04,
+   0.305
+  ]
+ },
+ "40": {
+  "top_split_sizes": [
+   99,
+   1
+  ],
+  "outliers": [
+   43
+  ],
+  "isolation_min_median_max": [
+   0.022,
+   0.036,
+   0.299
+  ]
+ }
+}

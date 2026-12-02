@@ -1,0 +1,43 @@
+{
+ "chance_same_kind": 0.351,
+ "chance_same_token_id": 0.0149,
+ "layers": {
+  "10": {
+   "eta2_PC1_by_kind": 0.366,
+   "eta2_PC2_by_kind": 0.415,
+   "eta2_PC1_by_region": 0.003,
+   "eta2_PC2_by_region": 0.0,
+   "neighbours_same_kind": 0.997,
+   "neighbours_same_token_id": 0.941,
+   "neighbours_same_token_id_rare_tokens": 0.914
+  },
+  "20": {
+   "eta2_PC1_by_kind": 0.243,
+   "eta2_PC2_by_kind": 0.105,
+   "eta2_PC1_by_region": 0.015,
+   "eta2_PC2_by_region": 0.0,
+   "neighbours_same_kind": 0.908,
+   "neighbours_same_token_id": 0.692,
+   "neighbours_same_token_id_rare_tokens": 0.683
+  },
+  "30": {
+   "eta2_PC1_by_kind": 0.224,
+   "eta2_PC2_by_kind": 0.217,
+   "eta2_PC1_by_region": 0.009,
+   "eta2_PC2_by_region": 0.001,
+   "neighbours_same_kind": 0.903,
+   "neighbours_same_token_id": 0.694,
+   "neighbours_same_token_id_rare_tokens": 0.668
+  },
+  "40": {
+   "eta2_PC1_by_kind": 0.419,
+   "eta2_PC2_by_kind": 0.299,
+   "eta2_PC1_by_region": 0.003,
+   "eta2_PC2_by_region": 0.004,
+   "neighbours_same_kind": 0.952,
+   "neighbours_same_token_id": 0.703,
+   "neighbours_same_token_id_rare_tokens": 0.64
+  }
+ },
+ "share_of_states_with_rare_token (not among the 20 most frequent)": 0.561
+}

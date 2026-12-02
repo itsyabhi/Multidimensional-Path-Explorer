@@ -1,0 +1,15 @@
+# Analysis environment ("dr" venv): neighbours, projections, quality measures, report
+numpy==2.0.2
+scipy==1.13.1
+scikit-learn==1.6.1
+numba==0.60.0
+pynndescent==0.5.13   # 0.7.0 crashed UMAP at n >= 50k
+umap-learn==0.5.12
+openTSNE==1.0.4
+matplotlib
+reportlab==4.2.5
+# Data-reading environment (only needed to read the raw trajectories; Python 3.9)
+# torch==2.8.0
+# safetensors==0.7.0
+# pyarrow==21.0.0
+# transformers==4.57.6
